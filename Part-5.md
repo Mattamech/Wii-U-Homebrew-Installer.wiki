@@ -1,0 +1,2 @@
+Part 5 is different due to the drive letter of your sd card possibly being different than others. So in order for it to work, you MUST edit it to suit what drive the sd card is claiming.
+During Part 5's script it deletes the remaining .bat files including itself so you will have to close the window manually.

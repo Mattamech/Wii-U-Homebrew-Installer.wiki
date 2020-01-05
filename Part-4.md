@@ -1,1 +1,0 @@
-During Part 4's script it deletes the remaining .bat files including itself so you will have to close the window manually.
